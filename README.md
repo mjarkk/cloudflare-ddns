@@ -152,5 +152,5 @@ sudo systemctl status cloudflare-ddns
 View logs:
 
 ```bash
-sudo journalctl -u cloudflare-ddns -f
+sudo journalctl -fu cloudflare-ddns
 ```
